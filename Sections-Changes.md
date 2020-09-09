@@ -17,3 +17,8 @@ This is the same as the one above, but uses a background video instead.
 ### Divider
 The divider is a set full width chunky line, I think it adds a nice boldness to the layout. The only setting in it is its color, easy!
 
+***
+
+### Mosaic Collection List
+A full width collection list that features four collections as a mosaic. Each collection needs an image and a button text.
+* This is static right now, there is potential to turn this section into something more dynamic in the future (i.e. being able change how the mosaic is pieced together).
