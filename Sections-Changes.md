@@ -2,7 +2,7 @@ This page contains information of the new sections I have added to the theme, an
 
 ***
 
-### Image Hero with logo
+### Image Hero
 This section is supposed to be the default for the home page, where you are able to overlay a full width hero image, logo, some heading, and a button that links to a collection of products (e.g. 'sale', 'last chance', 'just arrived'). There are two other similar sections in the original theme: 'image with text block' and 'image with text overlay', with this one I am moving the logo down to the hero banner, so that there is no logo in the 
 navigation bar. 
 
@@ -11,4 +11,9 @@ navigation bar.
 
 ### Video Hero with logo
 This is the same as the one above, but uses a background video instead. 
+
+***
+
+### Divider
+The divider is a set full width chunky line, I think it adds a nice boldness to the layout. The only setting in it is its color, easy!
 
